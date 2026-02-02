@@ -1,0 +1,1 @@
+This project is a simple web site for our family trip to Peru.
